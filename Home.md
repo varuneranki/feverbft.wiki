@@ -42,7 +42,7 @@ Open a new terminal and navigate to the inner folder structure for peer-server a
 ### peer and peerb
 peer displays normal, non-byzantine behavior while peerb displays abnormal, byzantine behavior in the network.
 
-Open a new terminal for each block and navigate to the inner folder structure for both and build the respective docker files. Use `docker-compose up` command to run instances of peer and peerb nodes. The number of nodes is configured in the respective docker compose files `docker-compose.yaml`
+Open a new terminal for each block and navigate to the inner folder structure for both and build the respective docker files. Use `docker-compose up` command to run instances of peer and peerb nodes. The number of nodes is configured in the respective docker compose files `docker-compose.yaml`. **Do not forget to save the compose file after making the changes.**
 
 ![configuration of peer and peerb](https://github.com/varuneranki/feverbft/blob/master/images/configuration.png)
 configuration of 6 non byzantine peers and 6 byzantine peers
