@@ -45,6 +45,10 @@ peer displays normal, non-byzantine behavior while peerb displays abnormal, byza
 Open a new terminal for each block and navigate to the inner folder structure for both and build the respective docker files. Use `docker-compose up` command to run instances of peer and peerb nodes. The number of nodes is configured in the respective docker compose files `docker-compose.yaml`
 
 ![configuration of peer and peerb](https://github.com/varuneranki/feverbft/blob/master/images/configuration.png)
+configuration of 6 non byzantine peers and 6 byzantine peers
 
 # Performing the consensus
 Use the docker UI and open one of the running instances of peer or peerb and use the following commands.
+
+![6 non byzantine peers and 6 byzantine peers](https://github.com/varuneranki/feverbft/blob/master/images/6peer6peerb.png)
+consensus of 6 non byzantine peers and 6 byzantine peers
