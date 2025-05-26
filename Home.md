@@ -4,6 +4,9 @@ This project is part of the implementation for Master Thesis on the topic "FEVER
 
 # Implementation
 ## Build your Time-keeping device
+![Raspberry Pi3 (left) and BeagleBone Black Wireless (right) with ubox NEO-6M gps modules](https://github.com/varuneranki/feverbft/blob/master/images/RaspiGPS-min.jpeg)
+Raspberry Pi3 (left) and BeagleBone Black Wireless (right) with ubox NEO-6M gps modules
+
 It requires one or more Time-keeping servers based on the accuracy requirements. Alternatively if less accuracy is enough, select your nearest NTP public servers (Network Time Protocol) and configure it in the `simple_get_time()` function in the `clocky.rs` file for all instances of peers (`peer-server, peer, peerb`).
 
 `match sntpc::simple_get_time("time.google.com:123", socket.try_clone().unwrap()) {`
