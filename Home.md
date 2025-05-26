@@ -48,7 +48,16 @@ Open a new terminal for each block and navigate to the inner folder structure fo
 configuration of 6 non byzantine peers and 6 byzantine peers
 
 # Performing the consensus
-Use the docker UI and open one of the running instances of peer or peerb and use the following commands.
+YOU HAVE TO CHOOSE A LEADER: Use the docker UI and randomly open one of the running instances of peer or peerb and use the following commands.
+
+`START ATTACK` to instruct everyone to attack.
+
+`START RETREAT` to instruct everyone to retreat.
+
+`KLOCK` to just obtain NTP data for testing purposes if chrony clock sychronisation is working.
+
+Observations: peers repeat the same instruction to ATTACK or RETREAT when the leader instructs. Byzantine peers randomly decide to ATTACK or RETREAT irrespective of what the leader isntructs. For artifical test purposes, all instances of peerb respond with opposite of the leader's instruction. 
+
 
 ![6 non byzantine peers and 6 byzantine peers](https://github.com/varuneranki/feverbft/blob/master/images/6peer6peerb.png)
 consensus of 6 non byzantine peers and 6 byzantine peers
